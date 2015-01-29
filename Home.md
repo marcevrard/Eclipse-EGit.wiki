@@ -35,7 +35,7 @@ For more info see:<br>
 * Add the Git control tabs in the bottom window:<br>
 (near the ___Problems___ tab)
 <br>
-![](/Docs/Images/part2-01.png?raw=true)
+![](../Docs/Images/part2-01.png?raw=true)
 
 ###Setup EGit
 * Check the Git configuration in the Preference
